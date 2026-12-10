@@ -1,0 +1,19 @@
+# Godot
+.godot/
+*.import.tmp
+export_credentials.cfg
+
+# Builds
+/build/
+/export/
+*.exe
+*.pck
+*.x86_64
+*.dmg
+
+# Steam (local dev only)
+steam_appid.txt
+
+# OS
+.DS_Store
+Thumbs.db
